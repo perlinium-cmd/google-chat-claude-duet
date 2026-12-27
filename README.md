@@ -42,3 +42,7 @@ A single instruction file that asks Claude Duet to connect Google Chat: read inc
 - [Security and privacy](docs/security-and-privacy.md)
 - [Troubleshooting](docs/troubleshooting.md)
 - [References](docs/references.md)
+
+## License
+
+[MIT](LICENSE). Use it at your own risk.
